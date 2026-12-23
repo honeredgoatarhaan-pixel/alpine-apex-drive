@@ -10,8 +10,9 @@ No installer required — run `AlpineApexDrive.exe` directly. When new versions 
 
 ## Features
 
-- 12 drivable vehicles with paint customization and multiple camera views
+- 12 drivable vehicles with manual gears (`1`–`5`) or automatic shifting (`0`), paint customization, and multiple camera views
 - Open city district with multi-story residency towers, underground parking, working elevators, duplexes, parks, and street traffic
+- Upgraded center park fountain with rippling water, Voronoi caustics, swimming koi fish, branching blossom trees, drifting petals, PBR textures, volumetric sun rays, and post-processing
 - Seamless switching between driving and on-foot exploration
 - Highway sprint checkpoints, drift scoring, stunt ramps, and collectible coins
 - Dynamic daylight, sunset, and rain weather presets plus scalable graphics options
@@ -21,6 +22,7 @@ No installer required — run `AlpineApexDrive.exe` directly. When new versions 
 | Action | Keys |
 | --- | --- |
 | Drive / Walk | `W` `A` `S` `D` |
+| Manual Gears / Auto | `1`–`5` / `0` |
 | Drift / Handbrake / Jump | `Space` |
 | Boost / Sprint | `Shift` |
 | Enter / Exit / Interact | `E` |
