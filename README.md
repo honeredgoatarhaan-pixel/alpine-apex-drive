@@ -1,6 +1,40 @@
-# Alpine Apex: Open Mountain 3D
+# Suncrest Drive
 
-Public release distribution & auto-updater feed for **Alpine Apex Drive** (Windows x64).
+An open-world city driving and exploration game for Windows.
 
-Download the latest `AlpineApexDrive.exe` from the [Releases](https://github.com/honeredgoatarhaan-pixel/alpine-apex-drive/releases/latest) page.
-The game automatically checks `releases/latest/download/manifest.json` for updates and installs patches in-game ([U]).
+## Download
+
+**[Download Suncrest Drive (Windows x64)](https://github.com/honeredgoatarhaan-pixel/alpine-apex-drive/releases/latest/download/AlpineApexDrive.exe)**
+
+No installer required — run `AlpineApexDrive.exe` directly. When new versions are released, the game notifies you automatically and updates in-game (`U`).
+
+## Features
+
+- 12 drivable vehicles with paint customization and multiple camera views
+- Open city district with multi-story residency towers, underground parking, working elevators, duplexes, parks, and street traffic
+- Seamless switching between driving and on-foot exploration
+- Highway sprint checkpoints, drift scoring, stunt ramps, and collectible coins
+- Dynamic daylight, sunset, and rain weather presets plus scalable graphics options
+
+## Controls
+
+| Action | Keys |
+| --- | --- |
+| Drive / Walk | `W` `A` `S` `D` |
+| Drift / Handbrake / Jump | `Space` |
+| Boost / Sprint | `Shift` |
+| Enter / Exit / Interact | `E` |
+| Park Lock | `K` |
+| Camera View | `C` |
+| Garage & Fast Travel | `Tab` |
+| Controls Menu | `P` |
+| Game Updates | `U` |
+| Graphics / Weather / Audio | `F3` / `F4` / `M` |
+
+## Requirements
+
+- Windows 10 or Windows 11 (64-bit)
+- Direct3D 11 or OpenGL 3.3 capable GPU
+- ~300 MB free disk space
+
+> If Windows SmartScreen displays a prompt on first launch, click **More info → Run anyway**.
