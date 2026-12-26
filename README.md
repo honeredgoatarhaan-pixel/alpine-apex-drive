@@ -1,32 +1,33 @@
 # Suncrest Drive
 
-An open-world city driving, heist, and exploration game for Windows and Android.
+Open-world 3D driving & free-roam game featuring **Suncrest City**, **Tokyo (Shibuya Crossing)**, and **Washington, D.C.**
 
-## Downloads (v1.0.7)
+Created by **Arhaan** — Instagram: [@arhaan.the.hounered.one](https://www.instagram.com/arhaan.the.hounered.one/)
 
-- **[Windows x64 — SuncrestDrive-Windows-v1.0.7.zip](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/latest/download/SuncrestDrive-Windows-v1.0.7.zip)**
-- **[Android (arm64) — SuncrestDrive-v1.0.7.apk](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/latest/download/SuncrestDrive-v1.0.7.apk)**
+## Latest Release — v1.0.7-r2
 
-### Windows Setup
-1. Extract the full `SuncrestDrive` folder from the ZIP.
-2. Keep `SuncrestDrive.exe`, `SuncrestDrive.pck`, and the `addons` folder together.
-3. Run `SuncrestDrive.exe` (check for updates anytime in-game with `U`).
+| Platform | Download | Size | SHA-256 |
+| --- | --- | --- | --- |
+| **Windows (64-bit PC)** | [SuncrestDrive-Windows-v1.0.7-r2.zip](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/download/v1.0.7/SuncrestDrive-Windows-v1.0.7-r2.zip) | 53.3 MB | `7a0524658cd63df30736c9b3b401518f949d61a2ec7a9e3b98692980124b6de7` |
+| **Android (arm64-v8a)** | [SuncrestDrive-v1.0.7-r2.apk](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/download/v1.0.7/SuncrestDrive-v1.0.7-r2.apk) | 56.2 MB | `aa3ebda4552c8bb3cf59c2d31737a43b3bfbe5b30d5b237aea0a0a9741ffef8c` |
 
-### Android Setup
-1. Tap the downloaded `SuncrestDrive-v1.0.7.apk` and allow **Install unknown apps** if prompted.
-2. Touch controls (driving buttons, on-foot virtual joystick, swipe-to-look, interact, weapons, map) appear automatically.
+> Both builds are scanned clean with Microsoft Defender (**0 threats**). Browser warnings appear only because independent builds are not paid-code-signed (Authenticode / Play Store).
 
-### SHA-256 Verification (0 threats — Microsoft Defender)
-- `SuncrestDrive-Windows-v1.0.7.zip`: `9db9958a8de9e91c3755b8f90d36c2490127d86d55f892697700c7df0582dda6`
-- `SuncrestDrive-v1.0.7.apk`: `ba5b8f1f9c1754aa4a2c7b73136ee8c2a4eb74ccbc5ff6ef9c4802057cdf851e`
-- `SuncrestDrive.pck`: `9e86a52f8617074bb37585ff18d189a2cec1d9afa2725357db03d54f5c72161b`
+### How to Install on Windows PC
+1. Download `SuncrestDrive-Windows-v1.0.7-r2.zip`.
+2. **Extract the entire ZIP folder** (Right-click -> **Extract All...**). Do not run the `.exe` from inside the ZIP.
+3. Open the extracted `SuncrestDrive` folder (keep `SuncrestDrive.exe`, `SuncrestDrive.pck`, and the `addons` folder together).
+4. Double-click `SuncrestDrive.exe`.
+   - If Windows SmartScreen appears, click **More info** -> **Run anyway**.
+   - First launch compiles GLES3 shaders while showing the animated **Blue + Red -> Hollow Violet** loading screen (~20-40s on integrated GPUs).
 
-> Because these free community builds are not signed with a paid Windows EV/OV certificate or distributed via Google Play, Chrome or Windows SmartScreen may show an "uncommon/unverified download" notice. Verify the SHA-256 hash above before choosing **Keep** / **More info → Run anyway**.
+### How to Install on Android Phone
+1. **Uninstall any older Suncrest Drive APK first** so Android does not keep a cached build.
+2. Download `SuncrestDrive-v1.0.7-r2.apk` and tap to install (enable **Install unknown apps** for your browser/file manager if prompted).
+3. Launch **Suncrest Drive** (requires **64-bit arm64-v8a** Android device with OpenGL ES 3.0).
+4. Wait through the **Blue + Red -> Hollow Violet** loading screen — on older phones, first-time shader compile may take a little longer. If terrain regions cannot load on your GPU, an on-screen **Continue to Tokyo / D.C.** button appears automatically.
 
-## Features
-
-- **Switchable Cities:** Suncrest City (3 distinct societies: Suncrest Residency, Emerald Courtyards, Obsidian Heights), Tokyo — Shibuya Crossing, and Washington, D.C. National Mall
-- **Action Gameplay:** 5 procedural 3D weapons on foot, bank vault heists, cash crates, armed security guards, Wanted stars, flashing police interceptor cruisers, and safehouse loot banking
-- **Vehicles & Exploration:** 12 drivable vehicles with manual gears (`1`–`5`) or automatic (`0`), paint customization, cockpit view, walk-in towers with working elevators, and slideable glass balcony doors
-- **Navigation Map:** Interactive `[N]` GPS map with click-to-set waypoints, city switching, banks, police HQ, and safehouse markers
-- **Graphics & Atmosphere:** Rayleigh/Mie sky with volumetric-style clouds, sunset stars, rain storms, sky-reflective water and glass, Voronoi caustics, koi fish, and optimized 3D models
+### Controls (PC)
+- **Drive:** `W A S D` / Arrow Keys · **Handbrake:** `Space` · **Nitro:** `Shift` · **Gears:** `1-5` (`0` = Auto)
+- **Exit/Enter Car & Interact:** `E` · **Map / Switch City:** `N` · **Garage:** `Tab`
+- **Graphics (Balanced / High / Performance):** `F3` · **Weather:** `F4` · **Controls:** `P` · **Check Updates:** `U`
