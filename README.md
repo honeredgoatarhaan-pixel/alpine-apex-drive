@@ -4,26 +4,26 @@ Open-world 3D driving & free-roam game featuring **Suncrest City**, **Tokyo (Shi
 
 Created by **Arhaan** — Instagram: [@arhaan.the.hounered.one](https://www.instagram.com/arhaan.the.hounered.one/)
 
-## Latest Release — v1.0.7-r3
+## Latest Release — v1.0.7-r4
 
 | Platform | Download | Size | SHA-256 |
 | --- | --- | --- | --- |
-| **Android (arm64-v8a)** | [SuncrestDrive-v1.0.7-r3.apk](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/download/v1.0.7/SuncrestDrive-v1.0.7-r3.apk) | 43.6 MB | `70f449ec9b7adf50c526bb582dd59db4eff8ba0870677a94047847ceb7fb03c8` |
-| **Windows (64-bit PC)** | [SuncrestDrive-Windows-v1.0.7-r3.zip](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/download/v1.0.7/SuncrestDrive-Windows-v1.0.7-r3.zip) | 53.3 MB | `b5297f880d74d1f872a99dedce4d504f84e299997700b6d0a2815fc9e3297d8b` |
+| **Android (arm64-v8a)** | [SuncrestDrive-v1.0.7-r4.apk](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/download/v1.0.7/SuncrestDrive-v1.0.7-r4.apk) | 43.6 MB | `e42d7c97a46c0ac4f30465c4fe31f2d8925c8ea245dca6d87f620f91be93c220` |
+| **Windows (64-bit PC)** | [SuncrestDrive-Windows-v1.0.7-r4.zip](https://github.com/honeredgoatarhaan-pixel/suncrest-drive/releases/download/v1.0.7/SuncrestDrive-Windows-v1.0.7-r4.zip) | 53.4 MB | `80b04ec25874880b1cca24331d94d42fdc4f78519af795c7fefdd2155a51238a` |
 
 > Both builds are scanned clean with Microsoft Defender (**0 threats**). Browser warnings appear only because independent builds are not paid-code-signed (Authenticode / Play Store).
 
-### How to Install on Android Phone
-1. **Uninstall any older Suncrest Drive APK first** so Android doesn't keep a cached build.
-2. Download `SuncrestDrive-v1.0.7-r3.apk` and tap to install (enable **Install unknown apps** if prompted; requires 64-bit `arm64-v8a` Android).
-3. Launch **Suncrest Drive** — even on phones where `Terrain3D` or `Effekseer` cannot load, the built-in `FallbackTerrain` ground activates automatically and loads straight into the game.
+### Mobile Controls (Android)
+- **Joystick (bottom-left):** Up = Gas · Down = Brake / Reverse (`R`) · Left/Right = Steer (same joystick works on foot!)
+- **`BRAKE` (bottom-right):** Single handbrake / drift button (compact `NOS` pill above it)
+- **Graphics Mode:** Open **`GARAGE`** -> pick **Performance (Fastest)**, **Balanced**, or **High Quality**
+- **Close any popup:** Tap **anywhere outside** the popup or tap the **`✕`** button
 
-### How to Install on Windows PC
-1. Download `SuncrestDrive-Windows-v1.0.7-r3.zip`.
-2. **Extract the entire ZIP folder** (Right-click -> **Extract All...**) and keep `SuncrestDrive.exe`, `SuncrestDrive.pck`, and `addons` together.
-3. Double-click `SuncrestDrive.exe` (if SmartScreen appears, click **More info** -> **Run anyway**). Press **F3** in-game to toggle **Performance** mode on older GPUs.
+### Install on Android
+1. Uninstall any older Suncrest Drive app first (recommended so Android clears any cached build).
+2. Download and install `SuncrestDrive-v1.0.7-r4.apk` (requires 64-bit `arm64-v8a` Android).
 
-### Controls (PC)
-- **Drive:** `W A S D` / Arrows · **Handbrake:** `Space` · **Nitro:** `Shift` · **Gears:** `1-5` (`0` = Auto)
-- **Exit/Enter Car & Interact:** `E` · **Map / Switch City:** `N` · **Garage:** `Tab`
-- **Graphics:** `F3` · **Weather:** `F4` · **Controls:** `P` · **Check Updates:** `U`
+### Install on Windows PC
+1. Download `SuncrestDrive-Windows-v1.0.7-r4.zip` and **extract the entire folder** before running.
+2. Keep `SuncrestDrive.exe`, `SuncrestDrive.pck`, and `addons` together, then double-click `SuncrestDrive.exe` (SmartScreen: **More info** -> **Run anyway**).
+3. Controls: `W A S D` / Arrows · `Space` Handbrake · `Shift` Nitro · `1-5` Gears (`0` Auto) · `E` Exit/Interact · `N` Map · `Tab` Garage & Graphics · `P` Controls · `U` Updates · Click outside / `✕` / `Esc` to close popups.
