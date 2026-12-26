@@ -18,7 +18,7 @@ An open-world city driving, heist, and exploration game for Windows and Android.
 
 ### SHA-256 Verification (0 threats — Microsoft Defender)
 - `SuncrestDrive-Windows-v1.0.7.zip`: `9db9958a8de9e91c3755b8f90d36c2490127d86d55f892697700c7df0582dda6`
-- `SuncrestDrive-v1.0.7.apk`: `1ccf687a89ec6c2711674d9b92567ea9b070f5cffd29929d25b3bb0e5e202fbc`
+- `SuncrestDrive-v1.0.7.apk`: `ba5b8f1f9c1754aa4a2c7b73136ee8c2a4eb74ccbc5ff6ef9c4802057cdf851e`
 - `SuncrestDrive.pck`: `9e86a52f8617074bb37585ff18d189a2cec1d9afa2725357db03d54f5c72161b`
 
 > Because these free community builds are not signed with a paid Windows EV/OV certificate or distributed via Google Play, Chrome or Windows SmartScreen may show an "uncommon/unverified download" notice. Verify the SHA-256 hash above before choosing **Keep** / **More info → Run anyway**.
